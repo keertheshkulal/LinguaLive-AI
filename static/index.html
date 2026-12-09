@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>LinguaLive AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>LinguaLive AI</h1>
+    <p>Real-Time Multilingual Speech Recognition</p>
+</header>
+
+<main>
+
+    <section class="stats">
+        <div class="card">
+            <h3>AI Engine</h3>
+            <h2>Whisper</h2>
+        </div>
+
+        <div class="card">
+            <h3>Languages</h3>
+            <h2>Multilingual</h2>
+        </div>
+
+        <div class="card">
+            <h3>Saved Records</h3>
+            <h2 id="count">0</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+
+        <h2>Live Transcription</h2>
+
+        <p>Speak in English, Hindi or other languages.</p>
+
+        <div class="controls">
+            <button id="startBtn">
+                Start Recording
+            </button>
+
+            <button id="stopBtn" disabled>
+                Stop Recording
+            </button>
+        </div>
+
+        <p id="status">Ready to record</p>
+
+        <textarea id="transcript"
+            placeholder="Your transcription will appear here...">
+        </textarea>
+
+        <div class="controls">
+            <button id="saveBtn">
+                Save Transcription
+            </button>
+
+            <button id="clearBtn">
+                Clear
+            </button>
+        </div>
+
+    </section>
+
+    <section class="panel">
+        <h2>Transcription History</h2>
+        <div id="history"></div>
+    </section>
+
+</main>
+
+<footer>
+    LinguaLive AI | Powered by FastAPI and Whisper
+</footer>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
